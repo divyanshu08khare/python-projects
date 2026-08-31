@@ -24,5 +24,8 @@ if "oolong" in tea_varieties:
     print("\nyes, oolong is available")
 
 
+# list-comprehension
+
 squared_num = [x**2 for x in range(10)]
 print(squared_num)
+

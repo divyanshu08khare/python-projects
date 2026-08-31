@@ -25,3 +25,6 @@ print(mySet1)
 # a & b , a.intersection(b) (intersection)
 # a - b
 # a ^ b , In one but not both
+
+
+# Set cannot hold mutable objects that are lists or dictionary
